@@ -1,0 +1,28 @@
+{
+  "name": "thiepmoibt",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@fontsource/cormorant-garamond": "^5.2.0",
+    "@fontsource/dancing-script": "^5.2.0",
+    "@fontsource/patrick-hand": "^5.2.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^5.1.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^7.2.0"
+  }
+}
